@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+doit.sh
+
+# Generated reports
+*.html
+
+# Config with credentials
+govdeals/config.py
+govdeals/scraper.py
